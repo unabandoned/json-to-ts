@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.1.2](https://github.com/unabandoned/json-to-ts/compare/json-to-ts-v3.1.1...json-to-ts-v3.1.2) (2026-12-25)
+
+
+### Dependencies & maintenance
+
+* stop generating and shipping source maps ([#44](https://github.com/unabandoned/json-to-ts/issues/44)) ([1f35aa2](https://github.com/unabandoned/json-to-ts/commit/1f35aa2b758c7ed38e3eab1fdda55597cb7feb45))
+
 ## [3.1.1](https://github.com/unabandoned/json-to-ts/compare/json-to-ts-v3.1.0...json-to-ts-v3.1.1) (2026-09-23)
 
 
